@@ -1,8 +1,8 @@
-# LinkReader 隐私政策
+# LinkReader（小收藏）隐私政策
 
-最后更新：2026-10-10
+最后更新：2026-12-14
 
-LinkReader 是一个本地优先的私人内容收集箱。**我们不运营服务器，不收集、不上传你的任何数据。**
+LinkReader（中国大陆 App Store 与简体中文界面显示为「小收藏」）是一个本地优先的私人内容收集箱。**我们不运营服务器，不收集、不上传你的任何数据。**
 
 ## 我们收集什么
 
@@ -14,8 +14,10 @@ LinkReader 是一个本地优先的私人内容收集箱。**我们不运营服�
 
 全部存在你自己的设备上：
 
-- **收藏、文件夹、摘录、阅读进度、历史、快照**：存放在 App 本地的 SwiftData 数据库
+- **收藏、文件夹、摘录、阅读进度与状态、历史、快照**：存放在 App 本地的 SwiftData 数据库
 - **分享扩展收到的链接**：通过 App Group 容器在本机传给主 App
+- **桌面偏好**（例如「今天读一篇」的当日锁定）：存放在本机 App 偏好中
+- **收藏内搜索**（含已抓快照的正文片段）：只在本机查询，不上传、不做云端索引
 
 删除 App 即删除全部数据。我们不持有副本，也没有能力帮你恢复——这正是这个设计的目的。
 
@@ -33,7 +35,7 @@ App 内「我的 → 账号 → 删除账号」可以随时删除账号，无需
 
 如果你选择使用 Sign in with Apple，我们只会把 Apple 提供的一个不透明用户标识符存在**你的设备本地**，用于记住登录状态。姓名与邮箱不会被请求，也不会被存储或传输。
 
-我们不会接收或保存 Apple 的身份令牌，因此也没有可供撤销的令牌副本。如果想一并移除 Apple 侧对 LinkReader 的授权，可在系统「设置 → 你的名字 → 使用 Apple 登录」里操作。
+我们不会接收或保存 Apple 的身份令牌，因此也没有可供撤销的令牌副本。如果想一并移除 Apple 侧对小收藏（LinkReader）的授权，可在系统「设置 → 你的名字 → 使用 Apple 登录」里操作。
 
 ## 网络请求
 
@@ -64,7 +66,7 @@ App 不面向儿童，也不收集任何年龄信息。
 
 # LinkReader Privacy Policy
 
-Last updated: 2026-10-10
+Last updated: 2026-12-14
 
 LinkReader is a local-first personal reading desk. **We run no servers and collect no data.**
 
@@ -74,7 +76,7 @@ Nothing. There is no analytics SDK, no advertising, and no crash reporting. No c
 
 ## Where your data lives
 
-Entirely on your own device: bookmarks, folders, highlights, reading progress, history, and snapshots are stored in a local SwiftData database. Links shared via the Share Extension reach the main app through a local App Group container. Deleting the app deletes all of it — we hold no copy and cannot restore it, which is the point.
+Entirely on your own device: bookmarks, folders, highlights, reading progress and status, history, and snapshots are stored in a local SwiftData database. Desk preferences such as today’s locked read, and in-app search over notes or snapshot text, also stay on device — there is no cloud search index. Links shared via the Share Extension reach the main app through a local App Group container. Deleting the app deletes all of it — we hold no copy and cannot restore it, which is the point.
 
 ## Deleting your account
 

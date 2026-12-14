@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LinkReader 支持 / Support</title>
+<title>小收藏（LinkReader）支持 / Support</title>
 <style>
   :root {
     --bg: #ffffff;
@@ -54,8 +54,8 @@
 <body>
 <main>
 
-  <h1>LinkReader 支持</h1>
-  <p class="updated">最后更新：2026-10-10</p>
+  <h1>小收藏（LinkReader）支持</h1>
+  <p class="updated">最后更新：2026-12-14</p>
 
   <p class="lead">遇到问题、想提建议，或者想确认某个行为是不是预期内的，都从这里开始。</p>
 
@@ -86,14 +86,14 @@
   <p>「我的 → 账号 → 删除账号」，App 内点两下就走完，不需要发邮件，也不需要去任何网站。</p>
   <p>删除会清掉本机的账号记录和它名下的全部数据（收藏、历史、摘录、快照、偏好等），App 回到刚装好的样子。<strong>此操作不可撤销</strong>——数据从来没上传过，我们这边没有副本可以恢复。想留着的话，先导出。</p>
 
-  <h3>从 Safari 分享给 LinkReader，收藏没进来？</h3>
-  <p>分享扩展依赖 App Group 签名在本机把链接交给主 App，签名配置异常时这条链路会断。先试试在 LinkReader 里直接收藏 —— 主 App 内的收藏不受影响。如果只有分享进来的丢，重新安装 App 通常能修好。</p>
+  <h3>从 Safari 分享给小收藏，收藏没进来？</h3>
+  <p>分享扩展依赖 App Group 签名在本机把链接交给主 App，签名配置异常时这条链路会断。先试试在小收藏里直接收藏 —— 主 App 内的收藏不受影响。如果只有分享进来的丢，重新安装 App 通常能修好。</p>
 
   <h3>打开浏览器标签，我正听的音乐断了？</h3>
   <p>已知问题。打开浏览器标签会激活音频会话，可能打断其他 App 的播放。会修。</p>
 
   <h3>收藏多了翻不过来？</h3>
-  <p>端上的全文检索和 Spotlight 索引还没做，目前只能靠文件夹、兴趣分区和来源筛选来找。这是接下来的重点之一。</p>
+  <p>收藏页搜索可以找标题、链接、标签、备注，以及<strong>已抓快照</strong>里的正文，命中时会显示片段。还没做系统 Spotlight / OCR。没抓过快照的篇目，仍主要靠标题和文件夹找。</p>
 
   <h3>没有网络时收藏还能看吗？</h3>
   <p>能。收藏时会保存一份本地快照，断网后也能打开阅读；如果当时没能取到正文，会退回纯文本。</p>
@@ -105,7 +105,7 @@
 
   <div lang="en">
     <h1>LinkReader Support</h1>
-    <p class="updated">Last updated: 2026-10-10</p>
+    <p class="updated">Last updated: 2026-12-14</p>
 
     <p class="lead">Something broken, something you'd like to see, or just want to know whether a behaviour is expected? Start here.</p>
 
@@ -143,7 +143,7 @@
     <p>A known issue: opening a browser tab activates the audio session, which can interrupt playback from other apps. It's on the list.</p>
 
     <h3>Too many bookmarks to find anything?</h3>
-    <p>On-device full-text search and Spotlight indexing aren't built yet, so folders, interest sections, and source filters are what you have for now. It's one of the next major pieces of work.</p>
+    <p>Bookmarks search covers titles, URLs, tags, notes, and text inside <strong>captured snapshots</strong>, with a short snippet when it hits. System Spotlight / OCR still aren’t built. Without a snapshot, you’ll mostly find items by title or folder.</p>
 
     <h3>Does saved content work offline?</h3>
     <p>Yes. A local snapshot is saved when you bookmark, so it opens without a network connection. If the article body couldn't be fetched at the time, it falls back to plain text.</p>
