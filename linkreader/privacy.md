@@ -18,6 +18,7 @@ LinkReader（中国大陆 App Store 与简体中文界面显示为「小收藏�
 - **分享扩展收到的链接**：通过 App Group 容器在本机传给主 App
 - **桌面偏好**（例如「今天读一篇」的当日锁定）：存放在本机 App 偏好中
 - **收藏内搜索**（含已抓快照的正文片段）：只在本机查询，不上传、不做云端索引
+- **剪贴板（可选提示）**：仅在 App 回到前台时读取一次，用于询问是否把疑似漫画/影视/小说等链接加入收藏；不后台监听，不上传剪贴板内容
 
 删除 App 即删除全部数据。我们不持有副本，也没有能力帮你恢复——这正是这个设计的目的。
 
@@ -76,7 +77,7 @@ Nothing. There is no analytics SDK, no advertising, and no crash reporting. No c
 
 ## Where your data lives
 
-Entirely on your own device: bookmarks, folders, highlights, reading progress and status, history, and snapshots are stored in a local SwiftData database. Desk preferences such as today’s locked read, and in-app search over notes or snapshot text, also stay on device — there is no cloud search index. Links shared via the Share Extension reach the main app through a local App Group container. Deleting the app deletes all of it — we hold no copy and cannot restore it, which is the point.
+Entirely on your own device: bookmarks, folders, highlights, reading progress and status, history, and snapshots are stored in a local SwiftData database. Desk preferences such as today’s locked read, and in-app search over notes or snapshot text, also stay on device — there is no cloud search index. When the app becomes active it may briefly read the pasteboard to offer saving a collectible link; it does not monitor the clipboard in the background and never uploads pasteboard contents. Links shared via the Share Extension reach the main app through a local App Group container. Deleting the app deletes all of it — we hold no copy and cannot restore it, which is the point.
 
 ## Deleting your account
 
